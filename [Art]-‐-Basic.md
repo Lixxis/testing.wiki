@@ -1,4 +1,5 @@
-This will cover the basic information for art.
+# General
+The art-team works in a trello, contributors can find the link in the dev-info channel. Finished Patrol BGs should be added to the trello. Please add them as a .zip containing all the seasonal and light/dark variations. The folder should be titled [Biome]# Backgrounds.zip (i.e. Forest2 Backgrounds.zip if it is the second set of forest backgrounds) and the individual .pngs should follow the naming convention [season]_camp#_[light OR dark].png with the # ascending with the number of camp variations.  So if you were making a third Plains BG then you should create a folder named Plains2 Backgrounds and name your files [season]_camp3_[light OR dark].png.
 
 # CLANGEN Spritework
 The following guide covers the cat spirit, for more style guide see: [Style-Guide documentation](https://github.com/Lixxis/testing/wiki/%5BArt%5D-%E2%80%90-Style-Guide)
