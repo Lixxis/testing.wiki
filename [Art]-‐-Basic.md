@@ -1,6 +1,7 @@
 This will cover the basic information for art.
 
 # CLANGEN Spritework
+The following guide covers the cat spirit, for more style guide see: [Style-Guide documentation](https://github.com/Lixxis/testing/wiki/%5BArt%5D-%E2%80%90-Style-Guide)
 ## Style Guide
 _(by anju)_
 
